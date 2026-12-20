@@ -84,7 +84,7 @@ export default function LocationSection() {
             </div>
 
             <a
-              href={BIZ.maps}
+              href={BIZ.mapsDirections}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-amber to-ember px-6 py-4 text-sm font-bold text-ink hover:brightness-110 transition"

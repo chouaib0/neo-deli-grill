@@ -3,6 +3,7 @@
 Marketing + ordering website for **Neo Deli Grill** (deli-grill, healthy bowls & sandwiches), 215 Bd d'Anfa, Casablanca.
 
 - **Live menu ordering** — every dish has a quantity stepper and a "Commander" button that opens WhatsApp with a pre-filled message (item, quantity, unit price, total)
+- **Google review & directions CTAs** — "Laisser un avis sur Google" opens the review form (place ID `ChIJn95mLj_Tpw0RBzEVokzuuWc`); "Itinéraire" buttons open Google Maps directions to the restaurant
 - **Bilingual FR / EN** — toggle in the navbar, visitor preference saved in the browser
 - **4.8 / 1,651 Google reviews** displayed with links to Google Maps and Instagram
 - **Location & hours** — OpenStreetMap embed, address, opening hours, click-to-call
@@ -59,7 +60,7 @@ All business data is centralized — no need to touch components:
 
 | What | Where |
 | --- | --- |
-| Phone, WhatsApp number, address, hours, links | `lib/constants.js` |
+| Phone, WhatsApp number, address, hours, Google place ID, review/directions links | `lib/constants.js` |
 | Menu items, prices, categories, photos | `lib/menu.js` |
 | All texts (French + English) | `lib/i18n.js` |
 

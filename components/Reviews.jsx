@@ -1,6 +1,6 @@
 "use client";
 
-import { ExternalLink, BadgeCheck } from "lucide-react";
+import { ExternalLink, BadgeCheck, Star } from "lucide-react";
 import InstagramIcon from "./InstagramIcon";
 import { useLang } from "@/lib/LanguageContext";
 import { BIZ } from "@/lib/constants";
@@ -48,6 +48,15 @@ export default function Reviews() {
           </div>
 
           <div className="mt-9 flex flex-col sm:flex-row justify-center gap-3">
+            <a
+              href={BIZ.reviewUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-amber to-ember px-6 py-3 text-sm font-bold text-ink hover:brightness-110 transition"
+            >
+              <Star className="w-4 h-4 fill-ink" />
+              {t.reviews.writeReview}
+            </a>
             <a
               href={BIZ.maps}
               target="_blank"
