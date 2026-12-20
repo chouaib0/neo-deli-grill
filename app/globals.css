@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-bricolage), var(--font-inter), ui-sans-serif, sans-serif;
+
+  --color-ink: #0b0a08;
+  --color-coal: #14110d;
+  --color-panel: #1b1611;
+  --color-line: #2b241b;
+  --color-cream: #f6efe4;
+  --color-sand: #c9bda9;
+  --color-flame: #ff7a2f;
+  --color-ember: #e0511f;
+  --color-amber: #ffb25e;
+  --color-leaf: #8ac96b;
+  --color-wa: #25d366;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-cream);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-flame);
+  color: #1a0e05;
+}
+
+/* ---------- helpers ---------- */
+
+.text-gradient-flame {
+  background: linear-gradient(92deg, #ffb25e 0%, #ff7a2f 48%, #e0511f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glow-flame {
+  box-shadow: 0 18px 80px 12px rgba(255, 122, 47, 0.25);
+}
+
+.ember-bg {
+  background:
+    radial-gradient(60rem 30rem at 85% -10%, rgba(255, 122, 47, 0.16), transparent 60%),
+    radial-gradient(40rem 24rem at -10% 20%, rgba(224, 81, 31, 0.1), transparent 60%),
+    var(--color-ink);
+}
+
+.card-hover {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s, box-shadow 0.35s;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 122, 47, 0.45);
+  box-shadow: 0 22px 48px -18px rgba(255, 122, 47, 0.22);
+}
+
+.map-frame {
+  filter: saturate(0.82) contrast(1.02) brightness(0.92);
+  border: 1px solid var(--color-line);
+}
+
+/* thin scrollbar for category pills */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
